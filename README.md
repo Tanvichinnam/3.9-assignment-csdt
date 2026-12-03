@@ -1,7 +1,7 @@
 # 3.9-assignment-csdt
 
-##About 
+## About 
 This repo is used to practice the github team workflow: branches, pull requests and code reviews.
 
-##Contributors
+## Contributors
 - Sripradha-Reddy
